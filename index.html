@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0%;
+        position: relative;
+      }
+      header {
+        display: flex;
+        flex-direction: row;
+        gap: 200px;
+        border-bottom: 2px solid rgb(196, 196, 196);
+      }
+      .left {
+        padding: 20px;
+        width: 200px;
+        background-color: rgb(196, 196, 196);
+        border-right: 2px solid rgb(196, 196, 196);
+      }
+      .right {
+        padding: 20px;
+      }
+      input {
+        padding: 20px;
+        border-radius: 50px;
+        border: 2px solid rgb(196, 196, 196);
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+      }
+      .center {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+        padding-top: 20px;
+      }
+      .inputs {
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+      }
+      button {
+        padding: 20px;
+        border-radius: 50px;
+        border: 2px solid rgb(196, 196, 196);
+      }
+      .table {
+        display: flex;
+        flex-direction: column;
+        border: 2px solid rgb(196, 196, 196);
+      }
+      .infoo {
+        display: flex;
+        flex-direction: row;
+        width: 1000px;
+        justify-content: space-between;
+        padding: 10px;
+      }
+      .info {
+        display: flex;
+        flex-direction: row;
+        width: 1000px;
+        justify-content: space-between;
+        padding: 10px;
+      }
+      .menu-item {
+        padding: 15px;
+        border: 2px solid black;
+        margin-bottom: 10px;
+        cursor: pointer;
+      }
+
+      .menu-item.active {
+        background: black;
+        color: white;
+      }
+
+      .section {
+        display: none;
+      }
+
+      .section.show {
+        display: block;
+      }
+      .menu {
+        position: absolute;
+        display: none;
+      }
+      .lo {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="left">
+          <p class="bl">Blogger</p>
+        </div>
+        <div class="right">
+          <p>Admin Panel</p>
+        </div>
+      </header>
+      <div class="menu">
+        <div class="left">
+          <div class="menu-item active" data-target="add">Add blogs</div>
+          <div class="menu-item" data-target="list">Blog Lists</div>
+          <div class="menu-item" data-target="sub">Subscriptions</div>
+        </div>
+
+        <div class="center">
+          <div class="section add">ADD BLOGS FORM</div>
+          <div class="section list">BLOG LISTS</div>
+          <div class="section sub">SUBSCRIPTIONS</div>
+        </div>
+      </div>
+      <div class="center">
+        <div class="inputs">
+          <input
+            type="file"
+            accept="image/*"
+            class="imageInput"
+            placeholder="Upload image"
+          />
+          <input class="authorInput" type="text" placeholder="Author name..." />
+          <input class="blogInput" type="text" placeholder="Blog title..." />
+          <input
+            class="dateInput"
+            type="number"
+            name=""
+            id=""
+            placeholder="Date..."
+          />
+          <input class="actionInput" type="text" placeholder="Action..." />
+          <button>Add</button>
+        </div>
+
+        <div class="table">
+          <div style="background-color: rgb(181, 181, 181)" class="infoo">
+            <p><b>AUTHOR NAME</b></p>
+            <p><b>BLOG TITLE</b></p>
+            <p><b>DATE</b></p>
+            <p><b>ACTION</b></p>
+          </div>
+          <div class="info"></div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
